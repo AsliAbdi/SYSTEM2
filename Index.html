@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hamdan Full Smart School Management System</title>
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    </head>
+<body class="light-mode">
+
+<!-- SIDEBAR -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-logo">
+    <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+    <div class="logo-text">
+        
+      <span class="logo-name">HAMDAN</span>
+      <span class="logo-sub">Smart School</span>
+    </div>
+  </div>
+
+  <nav class="sidebar-nav">
+    <div class="nav-item active" data-page="dashboard">
+      <i class="fas fa-th-large"></i><span>Dashboard</span>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-label">Academic</div>
+      <div class="nav-item has-sub" data-group="students">
+        <i class="fas fa-user-graduate"></i><span>Students</span><i class="fas fa-chevron-down arrow"></i>
+      </div>
+      <div class="nav-sub" id="sub-students">
+        <div class="nav-sub-item" data-page="student-profile"><i class="fas fa-id-card"></i> Student Profile</div>
+        <div class="nav-sub-item" data-page="qr-id"><i class="fas fa-qrcode"></i> QR Student ID</div>
+        <div class="nav-sub-item" data-page="facial-recognition"><i class="fas fa-face-smile"></i> Facial Recognition</div>
+      </div>
+      <div class="nav-item has-sub" data-group="teachers">
+        <i class="fas fa-chalkboard-teacher"></i><span>Teachers</span><i class="fas fa-chevron-down arrow"></i>
+      </div>
+      <div class="nav-sub" id="sub-teachers">
+        <div class="nav-sub-item" data-page="teacher-dashboard"><i class="fas fa-tachometer-alt"></i> Teacher Dashboard</div>
+      </div>
+      <div class="nav-item" data-page="classes"><i class="fas fa-school"></i><span>Classes</span></div>
+      <div class="nav-item" data-page="subjects"><i class="fas fa-book-open"></i><span>Subjects</span></div>
+      
+      <div class="nav-item" data-page="attendance"><i class="fas fa-clipboard-check"></i><span>Attendance</span></div>
+      <div class="nav-item" data-page="exams"><i class="fas fa-file-alt"></i><span>Exams</span></div>
+      <div class="nav-item" data-page="homework"><i class="fas fa-pencil-alt"></i><span>Homework</span></div>
+      <div class="nav-item" data-page="timetable"><i class="fas fa-calendar-alt"></i><span>Timetable</span></div>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-label">Finance</div>
+      <div class="nav-item" data-page="payments"><i class="fas fa-money-bill-wave"></i><span>Payments</span></div>
+      <div class="nav-item" data-page="online-payment"><i class="fas fa-credit-card"></i><span>Online Payment</span></div>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-label">Library</div>
+      <div class="nav-item" data-page="library"><i class="fas fa-book"></i><span>Library</span></div>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-label">Transport</div>
+      <div class="nav-item" data-page="transport"><i class="fas fa-bus"></i><span>Bus Transport</span></div>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-label">Parent</div>
+      <div class="nav-item" data-page="parent-portal"><i class="fas fa-users"></i><span>Parent Portal</span></div>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-label">Communication</div>
+      <div class="nav-item" data-page="sms"><i class="fas fa-sms"></i><span>SMS Notifications</span></div>
+      <div class="nav-item" data-page="whatsapp"><i class="fab fa-whatsapp"></i><span>WhatsApp</span></div>
+      <div class="nav-item" data-page="qr-scanner"><i class="fas fa-qrcode"></i><span>QR Scanner</span></div>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-label">Reports</div>
+      <div class="nav-item" data-page="reports"><i class="fas fa-chart-bar"></i><span>Reports & Analytics</span></div>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-label">System</div>
+      <div class="nav-item" data-page="mobile-app"><i class="fas fa-mobile-alt"></i><span>Mobile App</span></div>
+      <div class="nav-item" data-page="backup"><i class="fas fa-database"></i><span>Backup & Restore</span></div>
+      <div class="nav-item" data-page="security"><i class="fas fa-shield-alt"></i><span>Security Features</span></div>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-label">System</div>
+      <div class="nav-item" data-page="users"><i class="fas fa-user-cog"></i><span>Users</span></div>
+      <div class="nav-item" data-page="settings"><i class="fas fa-cog"></i><span>Settings</span></div>
+    </div>
+  </nav>
+</aside>
+
+<!-- MAIN CONTENT -->
+<div class="main-wrapper">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+      <div class="search-box">
+        <i class="fas fa-search"></i>
+        <input type="text" placeholder="Search students, teachers, classes..."/>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <a href="https://wa.me/" target="_blank" class="topbar-icon whatsapp-icon" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      <div class="topbar-icon" title="SMS"><i class="fas fa-sms"></i></div>
+      <div class="topbar-icon notif-icon" title="Notifications">
+        <i class="fas fa-bell"></i>
+        <span class="badge">5</span>
+      </div>
+      <button class="theme-toggle" id="themeToggle" title="Toggle Dark/Light Mode">
+        <i class="fas fa-moon" id="themeIcon"></i>
+      </button>
+      <div class="admin-profile">
+        <div class="admin-avatar">A</div>
+        <div class="admin-info">
+          <span class="admin-name">Admin</span>
+          <span class="admin-role">Super Admin</span>
+        </div>
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </div>
+    
+  </header>
+
+  <main class="page-content" id="pageContent"></main>
+</div>
+
+    <script src="app.js"></script>
+</body>
+</html>
